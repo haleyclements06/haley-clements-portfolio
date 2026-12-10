@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Haley Clements | Portfolio</title>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#f8f7f5;color:#202020;font-family:Arial,sans-serif}
+header{border-bottom:1px solid #ddd;padding:22px 7%}
+.nav{display:flex;justify-content:space-between;align-items:center}
+.brand{font-size:13px;font-weight:bold;letter-spacing:3px;text-transform:uppercase}
+nav{display:flex;gap:25px}
+nav a{font-size:11px;letter-spacing:2px;text-transform:uppercase;text-decoration:none;color:#222}
+main{max-width:1100px;margin:auto;padding:80px 30px}
+.hero{padding:45px 0 90px}
+.eyebrow{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#888}
+h1{font:normal clamp(60px,9vw,100px)/.98 Georgia,serif;letter-spacing:-4px;margin:20px 0}
+.intro{font-size:16px;line-height:1.8;color:#666;max-width:650px}
+section{padding:65px 0;border-top:1px solid #ddd}
+h2{font:normal 48px Georgia,serif;margin:15px 0 25px}
+.about-text{font:22px/1.7 Georgia,serif;max-width:800px}
+.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:30px}
+.small{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#888}
+.video-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.video-card video{width:100%;aspect-ratio:16/9;background:#e9e6e0;display:block}
+.video-label{font:19px Georgia,serif;padding-top:15px;line-height:1.4}
+footer{border-top:1px solid #ddd;text-align:center;padding:35px;color:#888;font-size:11px;letter-spacing:2px;text-transform:uppercase}
+@media(max-width:700px){
+.nav{align-items:flex-start;gap:18px;flex-direction:column}
+.video-grid{grid-template-columns:1fr}
+.section-head{align-items:flex-start;gap:10px;flex-direction:column}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="nav">
+<div class="brand">Haley Clements</div>
+<nav>
+<a href="#about">About</a>
+<a href="#videos">Video Projects</a>
+</nav>
+</div>
+</header>
+
+<main>
+<div class="hero">
+<div class="eyebrow">Personal Portfolio</div>
+<h1>Haley Clements.</h1>
+<p class="intro">Creative storytelling through video, content creation, and visual media. A collection of projects and creative work.</p>
+</div>
+
+<section id="about">
+<div class="eyebrow">01 / About</div>
+<h2>About Me</h2>
+<p class="about-text">I'm Haley Clements. I'm passionate about creating engaging content, telling stories through video, and bringing creative ideas to life. This portfolio highlights selected projects and work from my creative journey.</p>
+</section>
+
+<section id="videos">
+<div class="section-head">
+<div>
+<div class="eyebrow">02 / Featured Work</div>
+<h2>Video Projects</h2>
+</div>
+<div class="small">Three Featured Videos</div>
+</div>
+
+<div class="video-grid">
+
+<div class="video-card">
+<video controls preload="metadata">
+<source src="videos/Getting to Know Dylan, Car & Personal Final Interview.mp4" type="video/mp4">
+Your browser does not support video playback.
+</video>
+<div class="video-label">Getting to Know Dylan, Car & Personal</div>
+</div>
+
+<div class="video-card">
+<video controls preload="metadata">
+<source src="videos/The Journey to Class - Narrative Project.mp4" type="video/mp4">
+Your browser does not support video playback.
+</video>
+<div class="video-label">The Journey to Class - Narrative Project</div>
+</div>
+
+<div class="video-card">
+<video controls preload="metadata">
+<source src="videos/Oil Change - Final Project 1.mp4" type="video/mp4">
+Your browser does not support video playback.
+</video>
+<div class="video-label">Oil Change - Final Project 1</div>
+</div>
+
+</div>
+</section>
+</main>
+
+<footer>Haley Clements · Portfolio</footer>
+</body>
+</html>
